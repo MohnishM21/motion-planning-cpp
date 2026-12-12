@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Motion Planning in C++: from Grid Search to Flyable Drone Trajectories"
+authors:
+  - family-names: Murugan
+    given-names: Mohnish
+    affiliation: "Indian Institute of Technology Madras"
+abstract: "C++17 planners from scratch: A*, JPS, Theta*, RRT* checked on 980k benchmark queries, plus minimum-snap drone flights"
+repository-code: "https://github.com/MohnishM21/motion-planning-cpp"
+license: MIT
+keywords:
+  - a-star
+  - cpp17
+  - jump-point-search
+  - minimum-snap
+  - motion-planning
+  - path-planning
+  - quadrotor
+  - rrt-star
