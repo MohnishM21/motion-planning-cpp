@@ -1,0 +1,36 @@
+{
+ "street": {
+  "scenarios": 197490,
+  "astar_mismatches": 0,
+  "jps_mismatches": 0,
+  "invalid_paths": 0,
+  "astar_max_abs_error": 3.685240699e-07,
+  "jps_max_abs_error": 3.685138381e-07,
+  "examples": []
+ },
+ "maze": {
+  "scenarios": 627000,
+  "astar_mismatches": 0,
+  "jps_mismatches": 0,
+  "invalid_paths": 0,
+  "astar_max_abs_error": 5.270712791e-07,
+  "jps_max_abs_error": 5.270658221e-07,
+  "examples": []
+ },
+ "dao": {
+  "scenarios": 155620,
+  "astar_mismatches": 0,
+  "jps_mismatches": 0,
+  "invalid_paths": 0,
+  "astar_max_abs_error": 2.677388693e-07,
+  "jps_max_abs_error": 2.677757038e-07,
+  "examples": []
+ },
+ "total": {
+  "scenarios": 980110,
+  "astar_mismatches": 0,
+  "jps_mismatches": 0,
+  "invalid_paths": 0,
+  "max_abs_error": 5.270712791e-07
+ }
+}
